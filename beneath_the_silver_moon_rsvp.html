@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beneath the Silver Moon | Sabrina's 18th Birthday</title>
+<style>
+:root{--navy:#05275e;--blue:#0a5993;--moon:#3c6f9d;--storm:#789dbb;--ice:#b8d4e8;--mist:#dce7f0;--pearl:#f5f1e8;--silver:#aebbcb}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% 0,#174c78,#061a35 58%,#031126);color:var(--pearl);font-family:Georgia,serif;min-height:100vh}
+main{max-width:920px;margin:auto;padding:24px 16px 48px}.shell{border:1px solid #789dbb88;border-radius:24px;background:#061b34eF;overflow:hidden;box-shadow:0 24px 70px #0008}
+header{text-align:center;padding:38px 22px 28px;background:linear-gradient(145deg,#0a355b,#061a35 70%);border-bottom:1px solid #789dbb66}
+.crest{width:82px;height:82px;margin:0 auto 18px;border:1px solid var(--silver);border-radius:50%;display:grid;place-items:center;color:var(--ice);font-size:34px}
+.eyebrow{letter-spacing:.24em;text-transform:uppercase;color:var(--ice);font:11px Arial,sans-serif}
+h1{font-weight:normal;font-size:clamp(32px,6vw,54px);line-height:1.08;margin:14px 0;color:var(--pearl)}
+.sub{color:var(--ice);font:14px Arial,sans-serif;letter-spacing:.08em}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:16px;background:#07172b;border-bottom:1px solid #789dbb55}
+nav button,.action{border:1px solid #789dbb88;background:#0a2b4d;color:var(--pearl);border-radius:999px;padding:10px 14px;font:12px Arial,sans-serif;cursor:pointer}
+nav button.active,nav button:hover,.action:hover{background:#1a527b;border-color:var(--ice)}
+section{display:none;padding:30px clamp(18px,5vw,48px) 42px;min-height:350px}section.active{display:block}
+h2{font-weight:normal;color:var(--ice);font-size:30px;margin:0 0 18px;text-align:center}
+p{line-height:1.8;color:#e8edf2;font-size:16px}.center{text-align:center}.rule{width:80px;height:1px;background:var(--silver);margin:20px auto}
+.detail-grid,.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:22px 0}
+.panel,.gift{border:1px solid #789dbb77;border-radius:15px;padding:18px;background:#0a2b4d88}
+.panel small,.muted{color:var(--ice);font:11px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.panel strong{display:block;margin-top:8px;font-size:17px;font-weight:normal;line-height:1.5}
+.swatches{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:24px 0}.swatch{height:72px;border-radius:10px;border:1px solid #ffffff55}.swatch-label{text-align:center;font:11px Arial,sans-serif;color:var(--ice);margin-top:7px}
+.gift h3{font-weight:normal;color:var(--ice);margin:0 0 12px}.gift ul{padding-left:18px;margin:0;line-height:1.9;color:#e8edf2}
+.action{display:inline-block;text-decoration:none;padding:13px 20px;margin:10px 4px;font-size:13px}
+footer{text-align:center;padding:18px;color:#b8d4e8;font:10px Arial,sans-serif;letter-spacing:.18em;border-top:1px solid #789dbb55}
+@media(max-width:520px){.swatches{grid-template-columns:repeat(2,1fr)}nav button{font-size:11px;padding:9px 11px}section{padding-top:25px}}
+</style>
+</head>
+<body><main><div class="shell">
+<header><div class="crest" aria-hidden="true">☾ ≋</div><div class="eyebrow">You are warmly invited</div><h1>Beneath the Silver Moon</h1><div class="sub">Sabrina’s 18th Birthday Celebration</div></header>
+<nav id="tabs" aria-label="Invitation pages">
+<button class="active" data-page="cover">Cover</button><button data-page="invitation">Invitation</button><button data-page="details">Details</button><button data-page="attire">Attire</button><button data-page="gifts">Gift Guide</button><button data-page="treasures">18 Treasures</button><button data-page="rsvp">RSVP</button>
+</nav>
+<section id="cover" class="active center"><div class="eyebrow">December 29, 2026 · 5:00 PM</div><div class="rule"></div><h2>A new chapter, a meaningful milestone, and a day worth celebrating.</h2><p>Come celebrate this special milestone with Sabrina.</p><button class="action" onclick="showPage('invitation')">Open Invitation</button></section>
+<section id="invitation"><h2>A Little Invitation</h2><p>I would be delighted to have you join me as I celebrate my 18th birthday. This occasion would not be complete without the people who have been part of my journey.</p><p>Your presence would mean so much as we gather for an evening of good company, heartfelt moments, and memories to cherish for years to come.</p><p>I hope to celebrate this milestone with you!</p><p class="center">With love,<br><strong>Sabrina</strong></p></section>
+<section id="details"><h2>When & Where</h2><div class="detail-grid"><div class="panel"><small>Date</small><strong>December 29, 2026</strong></div><div class="panel"><small>Time</small><strong>5:00 PM</strong></div><div class="panel"><small>Venue</small><strong>Anuada Residence<br>Natalio B. Bacalso S National Hwy, Sabang, Sibonga, Cebu</strong></div></div><p class="center">This celebration is for invited guests only. Kindly do not bring additional guests who are not included in your invitation.</p></section>
+<section id="attire"><h2>A Note on Attire</h2><p class="center">Guests are invited to wear shades of blue, pearl, and silver. Feel free to wear your favorite hues that complement our chosen palette and add to the beauty of this celebration. We look forward to seeing you dressed for the occasion!</p><div class="swatches"><div><div class="swatch" style="background:#05275e"></div><div class="swatch-label">Deep Ocean</div></div><div><div class="swatch" style="background:#0a5993"></div><div class="swatch-label">Ocean Blue</div></div><div><div class="swatch" style="background:#3c6f9d"></div><div class="swatch-label">Moonlit Blue</div></div><div><div class="swatch" style="background:#789dbb"></div><div class="swatch-label">Storm Blue</div></div><div><div class="swatch" style="background:#b8d4e8"></div><div class="swatch-label">Ice Blue</div></div><div><div class="swatch" style="background:#dce7f0"></div><div class="swatch-label">Sea Mist</div></div><div><div class="swatch" style="background:#f5f1e8"></div><div class="swatch-label">Pearl</div></div><div><div class="swatch" style="background:#aebbcb"></div><div class="swatch-label">Moon Silver</div></div></div></section>
+<section id="gifts"><h2>A Little Gift Guide</h2><div class="cards">
+<div class="gift"><h3>Sweet Treats & Snacks</h3><ul><li>C2 (1 Liter)</li><li>Chuckie Big</li><li>Cheezy</li><li>Cheetos</li><li>Kinder Bueno</li><li>Chocolates</li><li>Big chichirya</li><li>Fries</li></ul></div>
+<div class="gift"><h3>Little Keepsakes</h3><ul><li>Anything Panda</li><li>Plushy</li><li>Studio Ghibli Keychains</li><li>Personalized Scrapbook</li><li>A Letter 🥹</li><li>Video greetings / memories montage</li></ul></div>
+<div class="gift"><h3>Accessories & Extras</h3><ul><li>Any Accessories</li><li>Hair Accessories</li><li>Pearl / Silver Necklace</li><li>Silver Hoop Earrings</li><li>Cherry-flavored Lip Balm</li><li>Lavender-scented Candle</li></ul></div>
+<div class="gift"><h3>Style & Everyday Finds</h3><ul><li>Cute Everyday Bag</li><li>Off-shoulder Tops (with sleeves pls, short or long)</li><li>Boots 🥹</li><li>Cute Baby Doll Tops (Raf inspired)</li><li>Headset (iOS)</li><li>Phone Case (iPhone 12 base)</li></ul></div></div><p class="center">Please know that this guide is only for reference, never an obligation. Any gift given with love is truly appreciated. Above all, your presence in celebrating this special milestone with me is already a gift in itself.</p></section>
+<section id="treasures"><h2>A Special Note for My 18 Treasures</h2><p>To my chosen 18 Treasures, thank you for being part of this meaningful milestone in my life.</p><p>I've prepared a little wishlist to help guide you with gift ideas. Feel free to browse through it, but please remember that these are only suggestions. Anything given with love and thoughtfulness will always mean so much to me.</p><p class="center"><a class="action" href="https://manitomanita.com/wishlist/sabrina-i6qh/#gifts" target="_blank" rel="noopener">View 18 Treasures Wishlist ↗</a></p></section>
+<section id="rsvp"><h2>Kindly RSVP</h2><p class="center">We hope you can celebrate this special day with us!</p><p class="center"><span class="muted">Please respond by December 20, 2026</span></p><p class="center"><a class="action" href="https://docs.google.com/forms/d/e/1FAIpQLSfTyOtlM8aZEF072lBpo81GtE8Rwz13YoMMToxgzGt-Dxr0jw/viewform?usp=publish-editor" target="_blank" rel="noopener">Open Official RSVP Form ↗</a></p><p class="center muted">Your response will be recorded through the official Google Form.</p></section>
+<footer>☾ &nbsp; BENEATH THE SILVER MOON &nbsp; ≋<br><br>DECEMBER 29, 2026</footer>
+</div></main>
+<script>
+function showPage(id){document.querySelectorAll('section').forEach(s=>s.classList.toggle('active',s.id===id));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+</script></body></html>
